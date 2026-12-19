@@ -6,7 +6,7 @@
 // Replace with your actual WhatsApp number.
 // Use international format without the + sign.
 
-const HOSPITAL_WHATSAPP_NUMBER = "+234 70323400";
+const HOSPITAL_WHATSAPP_NUMBER = "+234 7032343400";
 
 document.addEventListener("DOMContentLoaded", function () {
 
